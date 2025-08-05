@@ -1,0 +1,581 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 60;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		741787732E428B3C00F6CC73 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7417876A2E428B3C00F6CC73 /* Assets.xcassets */; };
+		741787752E428B3C00F6CC73 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 7417876D2E428B3C00F6CC73 /* LaunchScreen.storyboard */; };
+		741787762E428B3C00F6CC73 /* Main.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 7417876F2E428B3C00F6CC73 /* Main.storyboard */; };
+		741787772E428B3C00F6CC73 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 741787692E428B3C00F6CC73 /* AppDelegate.swift */; };
+		741787782E428B3C00F6CC73 /* SceneDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 741787702E428B3C00F6CC73 /* SceneDelegate.swift */; };
+		7417877C2E428B8200F6CC73 /* OneSignalExtension in Frameworks */ = {isa = PBXBuildFile; productRef = 7417877B2E428B8200F6CC73 /* OneSignalExtension */; };
+		7417877E2E428B8200F6CC73 /* OneSignalFramework in Frameworks */ = {isa = PBXBuildFile; productRef = 7417877D2E428B8200F6CC73 /* OneSignalFramework */; };
+		741787802E428B8200F6CC73 /* OneSignalInAppMessages in Frameworks */ = {isa = PBXBuildFile; productRef = 7417877F2E428B8200F6CC73 /* OneSignalInAppMessages */; };
+		741787822E428B8200F6CC73 /* OneSignalLocation in Frameworks */ = {isa = PBXBuildFile; productRef = 741787812E428B8200F6CC73 /* OneSignalLocation */; };
+		7417879F2E428B9B00F6CC73 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7417879E2E428B9B00F6CC73 /* ContentView.swift */; };
+		741787A22E428BB800F6CC73 /* UIImage+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 741787A02E428BB800F6CC73 /* UIImage+Extensions.swift */; };
+		741787A52E428BBA00F6CC73 /* GameObjects.swift in Sources */ = {isa = PBXBuildFile; fileRef = 741787A32E428BBA00F6CC73 /* GameObjects.swift */; };
+		741787A82E428BBC00F6CC73 /* LevelLayout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 741787A62E428BBC00F6CC73 /* LevelLayout.swift */; };
+		741787AB2E428BBF00F6CC73 /* GameViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 741787A92E428BBF00F6CC73 /* GameViewModel.swift */; };
+		741787B42E428BC100F6CC73 /* BaseScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 741787AC2E428BC100F6CC73 /* BaseScene.swift */; };
+		741787B52E428BC100F6CC73 /* GameScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 741787AD2E428BC100F6CC73 /* GameScene.swift */; };
+		741787B62E428BC100F6CC73 /* HowToPlayScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 741787AE2E428BC100F6CC73 /* HowToPlayScene.swift */; };
+		741787B72E428BC100F6CC73 /* LevelSelectionScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 741787AF2E428BC100F6CC73 /* LevelSelectionScene.swift */; };
+		741787B82E428BC100F6CC73 /* MainMenuScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 741787B02E428BC100F6CC73 /* MainMenuScene.swift */; };
+		741787B92E428BC100F6CC73 /* OnboardingScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 741787B12E428BC100F6CC73 /* OnboardingScene.swift */; };
+		741787BA2E428BC100F6CC73 /* SettingsScene.swift in Sources */ = {isa = PBXBuildFile; fileRef = 741787B22E428BC100F6CC73 /* SettingsScene.swift */; };
+		741787BF2E428BE300F6CC73 /* CheckLink.swift in Sources */ = {isa = PBXBuildFile; fileRef = 741787BB2E428BE300F6CC73 /* CheckLink.swift */; };
+		741787C02E428BE300F6CC73 /* InternetViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 741787BC2E428BE300F6CC73 /* InternetViewController.swift */; };
+		741787C12E428BE300F6CC73 /* LoaderViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 741787BD2E428BE300F6CC73 /* LoaderViewController.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		741787512E428AF000F6CC73 /* BallskodropKit.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = BallskodropKit.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		741787692E428B3C00F6CC73 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		7417876A2E428B3C00F6CC73 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		7417876B2E428B3C00F6CC73 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		7417876C2E428B3C00F6CC73 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		7417876E2E428B3C00F6CC73 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/Main.storyboard; sourceTree = "<group>"; };
+		741787702E428B3C00F6CC73 /* SceneDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SceneDelegate.swift; sourceTree = "<group>"; };
+		7417879E2E428B9B00F6CC73 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		741787A02E428BB800F6CC73 /* UIImage+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UIImage+Extensions.swift"; sourceTree = "<group>"; };
+		741787A32E428BBA00F6CC73 /* GameObjects.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameObjects.swift; sourceTree = "<group>"; };
+		741787A62E428BBC00F6CC73 /* LevelLayout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LevelLayout.swift; sourceTree = "<group>"; };
+		741787A92E428BBF00F6CC73 /* GameViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameViewModel.swift; sourceTree = "<group>"; };
+		741787AC2E428BC100F6CC73 /* BaseScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BaseScene.swift; sourceTree = "<group>"; };
+		741787AD2E428BC100F6CC73 /* GameScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GameScene.swift; sourceTree = "<group>"; };
+		741787AE2E428BC100F6CC73 /* HowToPlayScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HowToPlayScene.swift; sourceTree = "<group>"; };
+		741787AF2E428BC100F6CC73 /* LevelSelectionScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LevelSelectionScene.swift; sourceTree = "<group>"; };
+		741787B02E428BC100F6CC73 /* MainMenuScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainMenuScene.swift; sourceTree = "<group>"; };
+		741787B12E428BC100F6CC73 /* OnboardingScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingScene.swift; sourceTree = "<group>"; };
+		741787B22E428BC100F6CC73 /* SettingsScene.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsScene.swift; sourceTree = "<group>"; };
+		741787BB2E428BE300F6CC73 /* CheckLink.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CheckLink.swift; sourceTree = "<group>"; };
+		741787BC2E428BE300F6CC73 /* InternetViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = InternetViewController.swift; sourceTree = "<group>"; };
+		741787BD2E428BE300F6CC73 /* LoaderViewController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoaderViewController.swift; sourceTree = "<group>"; };
+		741787C22E428C6600F6CC73 /* BallskodropKit.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = BallskodropKit.entitlements; sourceTree = "<group>"; };
+		F2608CB6F89AC078D71F9C91 /* Pods_BallskodropKit.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_BallskodropKit.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		FA49AE333E33AA642F674343 /* Pods-BallskodropKit.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-BallskodropKit.release.xcconfig"; path = "Target Support Files/Pods-BallskodropKit/Pods-BallskodropKit.release.xcconfig"; sourceTree = "<group>"; };
+		FBB57F95E2E321481338176E /* Pods-BallskodropKit.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-BallskodropKit.debug.xcconfig"; path = "Target Support Files/Pods-BallskodropKit/Pods-BallskodropKit.debug.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		7417874E2E428AF000F6CC73 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				741787802E428B8200F6CC73 /* OneSignalInAppMessages in Frameworks */,
+				7417877E2E428B8200F6CC73 /* OneSignalFramework in Frameworks */,
+				741787822E428B8200F6CC73 /* OneSignalLocation in Frameworks */,
+				7417877C2E428B8200F6CC73 /* OneSignalExtension in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		3F59CF92579F67B606B73736 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				F2608CB6F89AC078D71F9C91 /* Pods_BallskodropKit.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		741787482E428AF000F6CC73 = {
+			isa = PBXGroup;
+			children = (
+				741787722E428B3C00F6CC73 /* BallskodropKit */,
+				741787522E428AF000F6CC73 /* Products */,
+				AABF61C51EDE0405BC705622 /* Pods */,
+				3F59CF92579F67B606B73736 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		741787522E428AF000F6CC73 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				741787512E428AF000F6CC73 /* BallskodropKit.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		741787722E428B3C00F6CC73 /* BallskodropKit */ = {
+			isa = PBXGroup;
+			children = (
+				741787C22E428C6600F6CC73 /* BallskodropKit.entitlements */,
+				741787BE2E428BE300F6CC73 /* LoadingView */,
+				741787692E428B3C00F6CC73 /* AppDelegate.swift */,
+				7417876A2E428B3C00F6CC73 /* Assets.xcassets */,
+				7417876B2E428B3C00F6CC73 /* Info.plist */,
+				7417876D2E428B3C00F6CC73 /* LaunchScreen.storyboard */,
+				7417876F2E428B3C00F6CC73 /* Main.storyboard */,
+				741787702E428B3C00F6CC73 /* SceneDelegate.swift */,
+				741787A12E428BB800F6CC73 /* Extensions */,
+				741787A42E428BBA00F6CC73 /* GameObjects */,
+				741787A72E428BBC00F6CC73 /* Levels */,
+				741787AA2E428BBF00F6CC73 /* Models */,
+				741787B32E428BC100F6CC73 /* Scenes */,
+				7417879E2E428B9B00F6CC73 /* ContentView.swift */,
+			);
+			path = BallskodropKit;
+			sourceTree = "<group>";
+		};
+		741787A12E428BB800F6CC73 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				741787A02E428BB800F6CC73 /* UIImage+Extensions.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		741787A42E428BBA00F6CC73 /* GameObjects */ = {
+			isa = PBXGroup;
+			children = (
+				741787A32E428BBA00F6CC73 /* GameObjects.swift */,
+			);
+			path = GameObjects;
+			sourceTree = "<group>";
+		};
+		741787A72E428BBC00F6CC73 /* Levels */ = {
+			isa = PBXGroup;
+			children = (
+				741787A62E428BBC00F6CC73 /* LevelLayout.swift */,
+			);
+			path = Levels;
+			sourceTree = "<group>";
+		};
+		741787AA2E428BBF00F6CC73 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				741787A92E428BBF00F6CC73 /* GameViewModel.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		741787B32E428BC100F6CC73 /* Scenes */ = {
+			isa = PBXGroup;
+			children = (
+				741787AC2E428BC100F6CC73 /* BaseScene.swift */,
+				741787AD2E428BC100F6CC73 /* GameScene.swift */,
+				741787AE2E428BC100F6CC73 /* HowToPlayScene.swift */,
+				741787AF2E428BC100F6CC73 /* LevelSelectionScene.swift */,
+				741787B02E428BC100F6CC73 /* MainMenuScene.swift */,
+				741787B12E428BC100F6CC73 /* OnboardingScene.swift */,
+				741787B22E428BC100F6CC73 /* SettingsScene.swift */,
+			);
+			path = Scenes;
+			sourceTree = "<group>";
+		};
+		741787BE2E428BE300F6CC73 /* LoadingView */ = {
+			isa = PBXGroup;
+			children = (
+				741787BB2E428BE300F6CC73 /* CheckLink.swift */,
+				741787BC2E428BE300F6CC73 /* InternetViewController.swift */,
+				741787BD2E428BE300F6CC73 /* LoaderViewController.swift */,
+			);
+			path = LoadingView;
+			sourceTree = "<group>";
+		};
+		AABF61C51EDE0405BC705622 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				FBB57F95E2E321481338176E /* Pods-BallskodropKit.debug.xcconfig */,
+				FA49AE333E33AA642F674343 /* Pods-BallskodropKit.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		741787502E428AF000F6CC73 /* BallskodropKit */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 741787642E428AF100F6CC73 /* Build configuration list for PBXNativeTarget "BallskodropKit" */;
+			buildPhases = (
+				FB54D6D4794B02CFB5DCC3CC /* [CP] Check Pods Manifest.lock */,
+				7417874D2E428AF000F6CC73 /* Sources */,
+				7417874E2E428AF000F6CC73 /* Frameworks */,
+				7417874F2E428AF000F6CC73 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = BallskodropKit;
+			productName = BallskodropKit;
+			productReference = 741787512E428AF000F6CC73 /* BallskodropKit.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		741787492E428AF000F6CC73 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1640;
+				LastUpgradeCheck = 1640;
+				TargetAttributes = {
+					741787502E428AF000F6CC73 = {
+						CreatedOnToolsVersion = 16.4;
+					};
+				};
+			};
+			buildConfigurationList = 7417874C2E428AF000F6CC73 /* Build configuration list for PBXProject "BallskodropKit" */;
+			compatibilityVersion = "Xcode 15.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 741787482E428AF000F6CC73;
+			packageReferences = (
+				7417877A2E428B8200F6CC73 /* XCRemoteSwiftPackageReference "OneSignal-iOS-SDK" */,
+			);
+			productRefGroup = 741787522E428AF000F6CC73 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				741787502E428AF000F6CC73 /* BallskodropKit */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		7417874F2E428AF000F6CC73 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				741787732E428B3C00F6CC73 /* Assets.xcassets in Resources */,
+				741787752E428B3C00F6CC73 /* LaunchScreen.storyboard in Resources */,
+				741787762E428B3C00F6CC73 /* Main.storyboard in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		FB54D6D4794B02CFB5DCC3CC /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-BallskodropKit-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		7417874D2E428AF000F6CC73 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				741787A52E428BBA00F6CC73 /* GameObjects.swift in Sources */,
+				7417879F2E428B9B00F6CC73 /* ContentView.swift in Sources */,
+				741787A22E428BB800F6CC73 /* UIImage+Extensions.swift in Sources */,
+				741787A82E428BBC00F6CC73 /* LevelLayout.swift in Sources */,
+				741787AB2E428BBF00F6CC73 /* GameViewModel.swift in Sources */,
+				741787B42E428BC100F6CC73 /* BaseScene.swift in Sources */,
+				741787B52E428BC100F6CC73 /* GameScene.swift in Sources */,
+				741787B62E428BC100F6CC73 /* HowToPlayScene.swift in Sources */,
+				741787B72E428BC100F6CC73 /* LevelSelectionScene.swift in Sources */,
+				741787B82E428BC100F6CC73 /* MainMenuScene.swift in Sources */,
+				741787B92E428BC100F6CC73 /* OnboardingScene.swift in Sources */,
+				741787BA2E428BC100F6CC73 /* SettingsScene.swift in Sources */,
+				741787772E428B3C00F6CC73 /* AppDelegate.swift in Sources */,
+				741787782E428B3C00F6CC73 /* SceneDelegate.swift in Sources */,
+				741787BF2E428BE300F6CC73 /* CheckLink.swift in Sources */,
+				741787C02E428BE300F6CC73 /* InternetViewController.swift in Sources */,
+				741787C12E428BE300F6CC73 /* LoaderViewController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXVariantGroup section */
+		7417876D2E428B3C00F6CC73 /* LaunchScreen.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				7417876C2E428B3C00F6CC73 /* Base */,
+			);
+			name = LaunchScreen.storyboard;
+			sourceTree = "<group>";
+		};
+		7417876F2E428B3C00F6CC73 /* Main.storyboard */ = {
+			isa = PBXVariantGroup;
+			children = (
+				7417876E2E428B3C00F6CC73 /* Base */,
+			);
+			name = Main.storyboard;
+			sourceTree = "<group>";
+		};
+/* End PBXVariantGroup section */
+
+/* Begin XCBuildConfiguration section */
+		741787652E428AF100F6CC73 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = FBB57F95E2E321481338176E /* Pods-BallskodropKit.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = BallskodropKit/BallskodropKit.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BallskodropKit/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Ballskodrop;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ballskodrop2.prema2;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		741787662E428AF100F6CC73 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = FA49AE333E33AA642F674343 /* Pods-BallskodropKit.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_ENTITLEMENTS = BallskodropKit/BallskodropKit.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = BallskodropKit/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Ballskodrop;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = UIInterfaceOrientationPortrait;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 16.6;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ballskodrop2.prema2;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+		741787672E428AF100F6CC73 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		741787682E428AF100F6CC73 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.5;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7417874C2E428AF000F6CC73 /* Build configuration list for PBXProject "BallskodropKit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				741787672E428AF100F6CC73 /* Debug */,
+				741787682E428AF100F6CC73 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		741787642E428AF100F6CC73 /* Build configuration list for PBXNativeTarget "BallskodropKit" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				741787652E428AF100F6CC73 /* Debug */,
+				741787662E428AF100F6CC73 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		7417877A2E428B8200F6CC73 /* XCRemoteSwiftPackageReference "OneSignal-iOS-SDK" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/OneSignal/OneSignal-iOS-SDK";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.2.14;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		7417877B2E428B8200F6CC73 /* OneSignalExtension */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7417877A2E428B8200F6CC73 /* XCRemoteSwiftPackageReference "OneSignal-iOS-SDK" */;
+			productName = OneSignalExtension;
+		};
+		7417877D2E428B8200F6CC73 /* OneSignalFramework */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7417877A2E428B8200F6CC73 /* XCRemoteSwiftPackageReference "OneSignal-iOS-SDK" */;
+			productName = OneSignalFramework;
+		};
+		7417877F2E428B8200F6CC73 /* OneSignalInAppMessages */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7417877A2E428B8200F6CC73 /* XCRemoteSwiftPackageReference "OneSignal-iOS-SDK" */;
+			productName = OneSignalInAppMessages;
+		};
+		741787812E428B8200F6CC73 /* OneSignalLocation */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7417877A2E428B8200F6CC73 /* XCRemoteSwiftPackageReference "OneSignal-iOS-SDK" */;
+			productName = OneSignalLocation;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 741787492E428AF000F6CC73 /* Project object */;
+}
